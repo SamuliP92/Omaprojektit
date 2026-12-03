@@ -1,0 +1,3 @@
+print("Tervetuloa Kauppaan")
+
+print("----------------------------")
