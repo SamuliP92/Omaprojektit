@@ -1,3 +1,0 @@
-print("Tervetuloa Kauppaan")
-
-print("----------------------------")
